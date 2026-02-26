@@ -2,7 +2,6 @@
 NBA Analytics Project - Phase 2
 Script: Player_Stats Table Creation
 Author: Judah
-Date: February 12, 2026
 Purpose: Creates the main Player_Stats table with business rule constraints
 */
 

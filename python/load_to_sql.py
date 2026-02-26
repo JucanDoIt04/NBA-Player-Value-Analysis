@@ -3,7 +3,7 @@ NBA Analytics Project - Phase 2
 Script: load_to_sql.py
 Purpose: Load cleaned player data from CSV into SQL Server
 Author: Judah
-Date: February 2026
+
 """
 
 import pandas as pd
@@ -14,7 +14,7 @@ import sys
 # SECTION 1: CONFIGURATION
 # ============================================================================
 
-# File paths (UPDATE THIS to match your actual path)
+# File paths 
 CSV_FILE = r'C:\NBA_Analytics_Project\data\cleaned\cleaned_player_data.csv'
 
 # SQL Server connection settings

@@ -4,7 +4,6 @@ NBA Player Performance & Salary Analysis - Data Cleaning Script
 This script cleans and prepares NBA player statistics and salary data for analysis.
 
 Author: Judah
-Date: January 2026
 Purpose: Portfolio project demonstrating ETL pipeline development
 
 Input Files:
@@ -19,13 +18,13 @@ Output:
 # =============================================================================
 # SECTION 1: IMPORTS
 # =============================================================================
-# Import the libraries we need for data manipulation
+# Import the libraries needed for data manipulation
 
 import pandas as pd  # Main library for working with tabular data
 import numpy as np   # Numerical operations and handling missing values
 import os            # For working with file paths
 
-# Set display options so we can see more data when printing
+# Set display options so more data can be seen when printing
 pd.set_option('display.max_columns', None)  # Show all columns
 pd.set_option('display.width', None)        # Don't wrap output
 pd.set_option('display.max_colwidth', 50)   # Max column width
@@ -34,7 +33,7 @@ pd.set_option('display.max_colwidth', 50)   # Max column width
 # =============================================================================
 # SECTION 2: CONFIGURATION
 # =============================================================================
-# Define our file paths and parameters
+# Define file paths and parameters
 
 # Minimum games played threshold (filters out outliers)
 MIN_GAMES = 20
@@ -42,7 +41,7 @@ MIN_GAMES = 20
 # Season we're analyzing
 TARGET_SEASON = 2022
 
-# File paths - UPDATE THESE TO MATCH YOUR ACTUAL FILE LOCATIONS
+# File paths
 # Note: Use raw strings (r"...") to handle Windows backslashes
 INPUT_STATS_FILE = r"C:\NBA_Analytics_Project\data\raw\raw_player_stat_data\Player_Totals.csv"
 INPUT_SALARY_FILE = r"C:\NBA_Analytics_Project\data\raw\raw_player_salary_data\Nba_Player_Salaries.csv"
@@ -59,7 +58,7 @@ print("NBA DATA CLEANING PIPELINE - STARTING")
 print("=" * 70)
 print()
 
-# Initialize our data quality report
+# Initialize data quality report
 report_lines = []
 report_lines.append("=" * 70)
 report_lines.append("DATA QUALITY REPORT")
@@ -84,7 +83,7 @@ df_salary = pd.read_csv(INPUT_SALARY_FILE, encoding='utf-8')
 print(f"✓ Loaded salary data: {len(df_salary):,} players")
 report_lines.append(f"Initial salary data loaded: {len(df_salary):,} records")
 
-# Initially, we used the following logic for df_salary, but the CSV files contain UTF-8 encoded characters (Example: Luka Dončić (Croatian letter č)
+# Initially, I used the following logic for df_salary, but the CSV files contain UTF-8 encoded characters (Example: Luka Dončić (Croatian letter č)
 # df_salary = pd.read_csv(INPUT_SALARY_FILE)
 
 # Quick peek at the data structure
@@ -182,7 +181,7 @@ print("-" * 70)
 print("✓ Fixing duplicate column headers...")
 df_salary.columns = ['Player Id', 'Player Name', '2022/2023', '2023/2024', '2024/2025', '2025/2026']
 
-# We only need the 2022/2023 salary column for our analysis
+# We only need the 2022/2023 salary column for the analysis
 # Create a working dataframe with just what we need
 df_salary_clean = df_salary[['Player Name', '2022/2023']].copy()
 df_salary_clean.columns = ['player_name', 'salary_raw']

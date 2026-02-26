@@ -1,0 +1,44 @@
+======================================================================
+DATA QUALITY REPORT
+======================================================================
+
+Initial player stats loaded: 33,096 records
+Initial salary data loaded: 574 records
+After filtering to 2022 season: 812 records
+After removing players with <20 games: 443 records
+
+Join Results:
+  - Players in stats (filtered): 443
+  - Players in salary: 574
+  - Players successfully matched: 353
+  - Match rate: 79.7%
+
+Unmatched Players:
+  - In stats but not salary: 90
+    Sample: Alperen Şengün, Avery Bradley, Ben McLemore, Boban Marjanović, Bogdan Bogdanović, Bojan Bogdanović, Brad Wanamaker, Brandon Boston Jr., Brandon Goodwin, Brandon Williams
+  - In salary but not stats: 221
+    Sample: John Wall, Kawhi Leonard, Luka Doncic, Ben Simmons, Kristaps Porzingis, Nikola Jokic, Jamal Murray, Michael Porter, Nikola Vucevic, Bojan Bogdanovic
+
+======================================================================
+FINAL DATASET SUMMARY
+======================================================================
+Total players in final dataset: 353
+Total columns: 30
+Season: 2022
+Minimum games played: 20
+
+Salary Statistics:
+  - Average salary: $10,269,982
+  - Median salary: $5,722,116
+  - Max salary: $48,070,014 (Stephen Curry)
+  - Min salary: $16,700 (Tristan Thompson)
+
+Performance Statistics:
+  - Average PPG: 10.6
+  - Average cost per point: $16,255
+
+Data Quality:
+  - No missing values in key columns: ✓
+  - No duplicate player records: ✓
+  - All salaries > $0: ✓
+  - All players have 20+ games: ✓

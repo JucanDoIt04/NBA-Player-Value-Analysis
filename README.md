@@ -49,6 +49,19 @@ Built as a portfolio project demonstrating the full data lifecycle — from raw 
 
 ```
 NBA-Analytics-Project/
+├── data/
+│   ├── cleaned/
+│      ├── cleaned_player_data.csv    # 353 players, analysis-ready
+│      ├── unmatched_stats.csv        # 90 players without salary data
+│      ├── unmatched_salary.csv       # 221 salary records without stats
+│      └── data_quality_report.txt    # ETL validation summary
+│   ├── raw/
+│      ├── raw_player_salary_data/    # Source salary data
+│      ├── raw_player_stat_data/      # Source statistical data
+├── powerbi/
+│   ├── NBA Player Value Analysis - 2022 Season.pbip
+│   ├── NBA Player Value Analysis - 2022 Season.Report/
+│   └── NBA Player Value Analysis - 2022 Season.SemanticModel/
 ├── python/
 │   ├── data_cleaning.py          # Phase 1: ETL pipeline
 │   ├── load_to_sql.py            # Phase 2: CSV to SQL Server loader
@@ -63,12 +76,10 @@ NBA-Analytics-Project/
 │   ├── page1_executive_insights.png
 │   ├── page2_player_deep_dive.png
 │   └── page3_player_data.png
-├── docs/
-│   └── NBA_Analytics_Documentation.docx  # Full technical documentation
 └── README.md
 ```
 
-
+**NOTE: The dashboard requires a local SQL Server Express instance with the NBA_Analytics database loaded, and the SQL scripts in the sql/ folder can be used to recreate it.**
 
 ---
 

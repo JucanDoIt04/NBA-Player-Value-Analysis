@@ -1,13 +1,12 @@
-# Ignore the entire data folder
-data/
-
 # Ignore the entire documentation folder
 documentation/
 
 # Ignore specific troubleshooting SQL
 sql/troubleshooting_truncate.sql
 
-# (Optional) Power BI temp files - usually handled by the .pbip's own gitignore, 
-# but doesn't hurt to have here.
+# Ignore Power BI temp files
 *.tmp
 *.log
+
+# Ignore the entire unnecessary_data folder
+unnecessary_data/
