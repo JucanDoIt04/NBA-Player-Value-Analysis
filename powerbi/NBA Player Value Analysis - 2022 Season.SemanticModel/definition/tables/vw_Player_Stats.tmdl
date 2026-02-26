@@ -1,0 +1,299 @@
+table vw_Player_Stats
+	lineageTag: 566e5bc7-64e2-4aac-8bdf-56f23f18234e
+
+	column PlayerID
+		dataType: int64
+		formatString: 0
+		lineageTag: 3da01076-e8a9-4f52-abd2-228579450b1a
+		summarizeBy: count
+		sourceColumn: PlayerID
+
+		annotation SummarizationSetBy = Automatic
+
+	column PlayerName
+		dataType: string
+		lineageTag: c1af6e30-4d5c-4263-843d-47ab7c646921
+		summarizeBy: none
+		sourceColumn: PlayerName
+
+		annotation SummarizationSetBy = Automatic
+
+	column Team
+		dataType: string
+		lineageTag: 2a8a565a-7c55-4f23-bdaa-20fd858ebd6e
+		summarizeBy: none
+		sourceColumn: Team
+
+		annotation SummarizationSetBy = Automatic
+
+	column Position
+		dataType: string
+		lineageTag: 88753c59-6d6f-44e0-8dbf-cfacaada0209
+		summarizeBy: none
+		sourceColumn: Position
+
+		annotation SummarizationSetBy = Automatic
+
+	column Age
+		dataType: int64
+		formatString: 0
+		lineageTag: cea2e85f-66db-4232-88e4-a2aafa18c566
+		summarizeBy: sum
+		sourceColumn: Age
+
+		annotation SummarizationSetBy = Automatic
+
+	column GamesPlayed
+		dataType: int64
+		formatString: 0
+		lineageTag: 8aee1a7e-7fa0-43b3-8e43-209b41698c4e
+		summarizeBy: sum
+		sourceColumn: GamesPlayed
+
+		annotation SummarizationSetBy = Automatic
+
+	column GamesStarted
+		dataType: int64
+		formatString: 0
+		lineageTag: f56916df-c3fd-4d50-a42e-dc86bf299f35
+		summarizeBy: sum
+		sourceColumn: GamesStarted
+
+		annotation SummarizationSetBy = Automatic
+
+	column MinutesPlayed
+		dataType: int64
+		formatString: 0
+		lineageTag: 0766d0f0-fb03-4900-a154-858be21567b5
+		summarizeBy: sum
+		sourceColumn: MinutesPlayed
+
+		annotation SummarizationSetBy = Automatic
+
+	column MinutesPerGame
+		dataType: double
+		lineageTag: 3ea86c16-81f1-4504-baae-06f6ec08b5bf
+		summarizeBy: sum
+		sourceColumn: MinutesPerGame
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column TotalPoints
+		dataType: int64
+		formatString: 0
+		lineageTag: cf1d04ca-8775-47a0-bb23-d3d9786a4997
+		summarizeBy: sum
+		sourceColumn: TotalPoints
+
+		annotation SummarizationSetBy = Automatic
+
+	column PointsPerGame
+		dataType: double
+		lineageTag: d0f6953d-8f16-435d-b50f-9bcca15449f4
+		summarizeBy: sum
+		sourceColumn: PointsPerGame
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column FieldGoalsMade
+		dataType: int64
+		formatString: 0
+		lineageTag: 5a81600e-82a9-451e-b4d8-d781385ef5a7
+		summarizeBy: sum
+		sourceColumn: FieldGoalsMade
+
+		annotation SummarizationSetBy = Automatic
+
+	column FieldGoalsAttempted
+		dataType: int64
+		formatString: 0
+		lineageTag: 5cb92964-038d-46a0-8f0b-48e9702c3fb2
+		summarizeBy: sum
+		sourceColumn: FieldGoalsAttempted
+
+		annotation SummarizationSetBy = Automatic
+
+	column FieldGoalPercentage
+		dataType: double
+		lineageTag: a4fe595c-c029-4c65-8cf7-94fdc420934a
+		summarizeBy: sum
+		sourceColumn: FieldGoalPercentage
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ThreePointersMade
+		dataType: int64
+		formatString: 0
+		lineageTag: 82d60e65-40aa-4179-9cbe-0d38ebfa5344
+		summarizeBy: sum
+		sourceColumn: ThreePointersMade
+
+		annotation SummarizationSetBy = Automatic
+
+	column ThreePointersAttempted
+		dataType: int64
+		formatString: 0
+		lineageTag: 8b0d615d-0e76-4d3f-9257-efbd1757560d
+		summarizeBy: sum
+		sourceColumn: ThreePointersAttempted
+
+		annotation SummarizationSetBy = Automatic
+
+	column ThreePointPercentage
+		dataType: double
+		lineageTag: 3707ee7f-abc3-412b-abda-e2a6a716e588
+		summarizeBy: sum
+		sourceColumn: ThreePointPercentage
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column FreeThrowsMade
+		dataType: int64
+		formatString: 0
+		lineageTag: 341ba518-c2c1-480d-bef1-8d94c47bab62
+		summarizeBy: sum
+		sourceColumn: FreeThrowsMade
+
+		annotation SummarizationSetBy = Automatic
+
+	column FreeThrowsAttempted
+		dataType: int64
+		formatString: 0
+		lineageTag: 01ab31e6-dc56-4de1-b5f0-eaca386c2fbc
+		summarizeBy: sum
+		sourceColumn: FreeThrowsAttempted
+
+		annotation SummarizationSetBy = Automatic
+
+	column FreeThrowPercentage
+		dataType: double
+		lineageTag: b5fbdb38-8a0b-4f35-aace-9887e2e07d9a
+		summarizeBy: sum
+		sourceColumn: FreeThrowPercentage
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column TotalRebounds
+		dataType: int64
+		formatString: 0
+		lineageTag: 4622ecfc-cc7a-4938-9ab3-35a261f35517
+		summarizeBy: sum
+		sourceColumn: TotalRebounds
+
+		annotation SummarizationSetBy = Automatic
+
+	column ReboundsPerGame
+		dataType: double
+		lineageTag: 20141d4a-22fa-42aa-b566-5d260af0e096
+		summarizeBy: sum
+		sourceColumn: ReboundsPerGame
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column TotalAssists
+		dataType: int64
+		formatString: 0
+		lineageTag: ac0c95cc-f0a2-4add-9293-2887dd104573
+		summarizeBy: sum
+		sourceColumn: TotalAssists
+
+		annotation SummarizationSetBy = Automatic
+
+	column AssistsPerGame
+		dataType: double
+		lineageTag: 7b004fe3-b277-45ad-862e-2c456cd823a8
+		summarizeBy: sum
+		sourceColumn: AssistsPerGame
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column TotalSteals
+		dataType: int64
+		formatString: 0
+		lineageTag: 56a71d06-e8d6-4d7e-adb4-c8e7bd3d84f1
+		summarizeBy: sum
+		sourceColumn: TotalSteals
+
+		annotation SummarizationSetBy = Automatic
+
+	column TotalBlocks
+		dataType: int64
+		formatString: 0
+		lineageTag: 1451b045-4ee7-4fd5-b038-40c05101a47d
+		summarizeBy: sum
+		sourceColumn: TotalBlocks
+
+		annotation SummarizationSetBy = Automatic
+
+	column TotalTurnovers
+		dataType: int64
+		formatString: 0
+		lineageTag: efe16940-dc3a-480d-bcad-8521191252a3
+		summarizeBy: sum
+		sourceColumn: TotalTurnovers
+
+		annotation SummarizationSetBy = Automatic
+
+	column Salary
+		dataType: decimal
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: 332843e2-8520-4006-8d0e-80f3772507e0
+		summarizeBy: sum
+		sourceColumn: Salary
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	column CostPerPoint
+		dataType: decimal
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: 6f387578-3f67-436d-aad0-17071b87a213
+		summarizeBy: sum
+		sourceColumn: CostPerPoint
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	column NameClean
+		dataType: string
+		lineageTag: cd3dba26-3e34-4434-a755-abc8d489c4ab
+		summarizeBy: none
+		sourceColumn: NameClean
+
+		annotation SummarizationSetBy = Automatic
+
+	column SalaryBucket
+		dataType: string
+		lineageTag: 282983f5-603b-4f1b-8c5e-5725b5e05586
+		summarizeBy: none
+		sourceColumn: SalaryBucket
+
+		annotation SummarizationSetBy = Automatic
+
+	partition vw_Player_Stats = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database("localhost\SQLEXPRESS", "NBA_Analytics"),
+				    dbo_vw_Player_Stats = Source{[Schema="dbo",Item="vw_Player_Stats"]}[Data]
+				in
+				    dbo_vw_Player_Stats
+
+	annotation PBI_ResultType = Table
+

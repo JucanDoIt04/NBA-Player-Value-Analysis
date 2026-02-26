@@ -1,0 +1,1644 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.6.0/schema.json",
+  "name": "4c2a78f1c509b031e748",
+  "position": {
+    "x": 241.64353137146031,
+    "y": 83.153803442531924,
+    "z": 1000,
+    "height": 611.21599111604667,
+    "width": 1013.4813992226541,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_Player_Stats"
+                    }
+                  },
+                  "Property": "PlayerName"
+                }
+              },
+              "queryRef": "vw_Player_Stats.PlayerName",
+              "nativeQueryRef": "Player Name",
+              "displayName": "Player Name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_Player_Stats"
+                    }
+                  },
+                  "Property": "Team"
+                }
+              },
+              "queryRef": "vw_Player_Stats.Team",
+              "nativeQueryRef": "Team"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_Player_Stats"
+                    }
+                  },
+                  "Property": "Position"
+                }
+              },
+              "queryRef": "vw_Player_Stats.Position",
+              "nativeQueryRef": "Position"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_Player_Stats"
+                    }
+                  },
+                  "Property": "Age"
+                }
+              },
+              "queryRef": "Sum(vw_Player_Stats.Age)",
+              "nativeQueryRef": "Age1",
+              "displayName": "Age"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_Player_Stats"
+                    }
+                  },
+                  "Property": "GamesPlayed"
+                }
+              },
+              "queryRef": "Sum(vw_Player_Stats.GamesPlayed)",
+              "nativeQueryRef": "GamesPlayed",
+              "displayName": "Games Played"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_Player_Stats"
+                    }
+                  },
+                  "Property": "GamesStarted"
+                }
+              },
+              "queryRef": "Sum(vw_Player_Stats.GamesStarted)",
+              "nativeQueryRef": "GamesStarted",
+              "displayName": "Games Started"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_Player_Stats"
+                    }
+                  },
+                  "Property": "MinutesPlayed"
+                }
+              },
+              "queryRef": "Sum(vw_Player_Stats.MinutesPlayed)",
+              "nativeQueryRef": "MinutesPlayed",
+              "displayName": "Minutes Played"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_Player_Stats"
+                    }
+                  },
+                  "Property": "MinutesPerGame"
+                }
+              },
+              "queryRef": "Sum(vw_Player_Stats.MinutesPerGame)",
+              "nativeQueryRef": "MinutesPerGame",
+              "displayName": "Minutes Per Game"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "vw_Player_Stats"
+                        }
+                      },
+                      "Property": "TotalPoints"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(vw_Player_Stats.TotalPoints)",
+              "nativeQueryRef": "Total Points",
+              "displayName": "Total Points"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "vw_Player_Stats"
+                        }
+                      },
+                      "Property": "PointsPerGame"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(vw_Player_Stats.PointsPerGame)",
+              "nativeQueryRef": "Points Per Game",
+              "displayName": "Points Per Game"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "vw_Player_Stats"
+                        }
+                      },
+                      "Property": "FieldGoalsMade"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(vw_Player_Stats.FieldGoalsMade)",
+              "nativeQueryRef": "Field Goals Made",
+              "displayName": "Field Goals Made"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "vw_Player_Stats"
+                        }
+                      },
+                      "Property": "FieldGoalsAttempted"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(vw_Player_Stats.FieldGoalsAttempted)",
+              "nativeQueryRef": "Field Goals Attempted",
+              "displayName": "Field Goals Attempted"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "vw_Player_Stats"
+                        }
+                      },
+                      "Property": "FieldGoalPercentage"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(vw_Player_Stats.FieldGoalPercentage)",
+              "nativeQueryRef": "Field Goal Percentage",
+              "displayName": "Field Goal Percentage",
+              "format": "0.00%;-0.00%;0.00%"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "vw_Player_Stats"
+                        }
+                      },
+                      "Property": "ThreePointersMade"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(vw_Player_Stats.ThreePointersMade)",
+              "nativeQueryRef": "Three Pointers Made",
+              "displayName": "Three Pointers Made"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "vw_Player_Stats"
+                        }
+                      },
+                      "Property": "ThreePointersAttempted"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(vw_Player_Stats.ThreePointersAttempted)",
+              "nativeQueryRef": "Three Pointers Attempted",
+              "displayName": "Three Pointers Attempted"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "vw_Player_Stats"
+                        }
+                      },
+                      "Property": "ThreePointPercentage"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(vw_Player_Stats.ThreePointPercentage)",
+              "nativeQueryRef": "Three Point Percentage",
+              "displayName": "Three Point Percentage",
+              "format": "0.00%;-0.00%;0.00%"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "vw_Player_Stats"
+                        }
+                      },
+                      "Property": "FreeThrowsMade"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(vw_Player_Stats.FreeThrowsMade)",
+              "nativeQueryRef": "Free Throws Made",
+              "displayName": "Free Throws Made"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "vw_Player_Stats"
+                        }
+                      },
+                      "Property": "FreeThrowsAttempted"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(vw_Player_Stats.FreeThrowsAttempted)",
+              "nativeQueryRef": "Free Throws Attempted",
+              "displayName": "Free Throws Attempted"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "vw_Player_Stats"
+                        }
+                      },
+                      "Property": "FreeThrowPercentage"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(vw_Player_Stats.FreeThrowPercentage)",
+              "nativeQueryRef": "Free Throw Percentage",
+              "displayName": "Free Throw Percentage",
+              "format": "0.00%;-0.00%;0.00%"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "vw_Player_Stats"
+                        }
+                      },
+                      "Property": "TotalRebounds"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(vw_Player_Stats.TotalRebounds)",
+              "nativeQueryRef": "Total Rebounds",
+              "displayName": "Total Rebounds"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "vw_Player_Stats"
+                        }
+                      },
+                      "Property": "ReboundsPerGame"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(vw_Player_Stats.ReboundsPerGame)",
+              "nativeQueryRef": "Rebounds Per Game",
+              "displayName": "Rebounds Per Game"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "vw_Player_Stats"
+                        }
+                      },
+                      "Property": "TotalAssists"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(vw_Player_Stats.TotalAssists)",
+              "nativeQueryRef": "Total Assists",
+              "displayName": "Total Assists"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "vw_Player_Stats"
+                        }
+                      },
+                      "Property": "AssistsPerGame"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(vw_Player_Stats.AssistsPerGame)",
+              "nativeQueryRef": "Assists Per Game",
+              "displayName": "Assists Per Game"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "vw_Player_Stats"
+                        }
+                      },
+                      "Property": "TotalSteals"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(vw_Player_Stats.TotalSteals)",
+              "nativeQueryRef": "Total Steals",
+              "displayName": "Total Steals"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "vw_Player_Stats"
+                        }
+                      },
+                      "Property": "TotalBlocks"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(vw_Player_Stats.TotalBlocks)",
+              "nativeQueryRef": "Total Blocks",
+              "displayName": "Total Blocks"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "vw_Player_Stats"
+                        }
+                      },
+                      "Property": "TotalTurnovers"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(vw_Player_Stats.TotalTurnovers)",
+              "nativeQueryRef": "Total Turnovers",
+              "displayName": "Total Turnovers"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "vw_Player_Stats"
+                        }
+                      },
+                      "Property": "Salary"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(vw_Player_Stats.Salary)",
+              "nativeQueryRef": "Salary",
+              "displayName": "Salary"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "vw_Player_Stats"
+                        }
+                      },
+                      "Property": "CostPerPoint"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(vw_Player_Stats.CostPerPoint)",
+              "nativeQueryRef": "Cost Per Point",
+              "displayName": "Cost Per Point"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_Player_Stats"
+                    }
+                  },
+                  "Property": "SalaryBucket"
+                }
+              },
+              "queryRef": "vw_Player_Stats.SalaryBucket",
+              "nativeQueryRef": "Salary Bucket",
+              "displayName": "Salary Bucket"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "vw_Player_Stats"
+                  }
+                },
+                "Property": "PlayerName"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "grid": [
+        {
+          "properties": {
+            "gridHorizontalColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": -0.2
+                    }
+                  }
+                }
+              }
+            },
+            "gridVertical": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "gridVerticalColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": -0.2
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnFormatting": [
+        {
+          "properties": {
+            "labelPrecision": {
+              "expr": {
+                "Literal": {
+                  "Value": "0L"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Sum(vw_Player_Stats.Salary)"
+          }
+        },
+        {
+          "properties": {
+            "labelPrecision": {
+              "expr": {
+                "Literal": {
+                  "Value": "2L"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Sum(vw_Player_Stats.CostPerPoint)"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Sum(vw_Player_Stats.TotalTurnovers)"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Sum(vw_Player_Stats.TotalBlocks)"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Sum(vw_Player_Stats.TotalSteals)"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Sum(vw_Player_Stats.AssistsPerGame)"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Sum(vw_Player_Stats.TotalAssists)"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Sum(vw_Player_Stats.ReboundsPerGame)"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Sum(vw_Player_Stats.TotalRebounds)"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Sum(vw_Player_Stats.FreeThrowPercentage)"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Sum(vw_Player_Stats.FreeThrowsAttempted)"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Sum(vw_Player_Stats.FreeThrowsMade)"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Sum(vw_Player_Stats.ThreePointPercentage)"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Sum(vw_Player_Stats.ThreePointersAttempted)"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Sum(vw_Player_Stats.ThreePointersMade)"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Sum(vw_Player_Stats.FieldGoalPercentage)"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Sum(vw_Player_Stats.FieldGoalsAttempted)"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Sum(vw_Player_Stats.FieldGoalsMade)"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Sum(vw_Player_Stats.PointsPerGame)"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Sum(vw_Player_Stats.TotalPoints)"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Sum(vw_Player_Stats.MinutesPerGame)"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Sum(vw_Player_Stats.MinutesPlayed)"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Sum(vw_Player_Stats.GamesStarted)"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Sum(vw_Player_Stats.GamesPlayed)"
+          }
+        },
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Left'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Sum(vw_Player_Stats.Age)"
+          }
+        }
+      ],
+      "columnWidth": [
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "107.88956962965109D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Sum(vw_Player_Stats.TotalTurnovers)"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "105.54366804920504D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Sum(vw_Player_Stats.Salary)"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "120.17586022282087D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Sum(vw_Player_Stats.CostPerPoint)"
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "fontColorPrimary": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 1,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "fontColorSecondary": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 1,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 1,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "''"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 1,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "2fb778dc584cca62ba9c",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "vw_Player_Stats"
+              }
+            },
+            "Property": "PlayerName"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "25d522c69e7280a0d909",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "vw_Player_Stats"
+              }
+            },
+            "Property": "Team"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "eef5a6173acb696a492c",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "vw_Player_Stats"
+              }
+            },
+            "Property": "Position"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "3292141f287ca6b1a100",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "vw_Player_Stats"
+              }
+            },
+            "Property": "Age"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "9cbaedffb560a9a36868",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "vw_Player_Stats"
+              }
+            },
+            "Property": "GamesPlayed"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "1c63498d030d08910004",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "vw_Player_Stats"
+              }
+            },
+            "Property": "GamesStarted"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "d325c8905abad8801cd9",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "vw_Player_Stats"
+              }
+            },
+            "Property": "MinutesPlayed"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "abf2e48a12ee2c873e88",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "vw_Player_Stats"
+              }
+            },
+            "Property": "MinutesPerGame"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "4e3689f07b0375ca992b",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "vw_Player_Stats"
+                  }
+                },
+                "Property": "TotalPoints"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "b1701ab1213c48c833a4",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "vw_Player_Stats"
+                  }
+                },
+                "Property": "PointsPerGame"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "ed4d5f5328530e4ce567",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "vw_Player_Stats"
+                  }
+                },
+                "Property": "FieldGoalsMade"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "dffaf82ac9615c1bb23b",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "vw_Player_Stats"
+                  }
+                },
+                "Property": "FieldGoalsAttempted"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "186a1a90612d00039364",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "vw_Player_Stats"
+                  }
+                },
+                "Property": "FieldGoalPercentage"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "0a60ef1c01053955cc09",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "vw_Player_Stats"
+                  }
+                },
+                "Property": "ThreePointersMade"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "a77deac49a01a39d3b3a",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "vw_Player_Stats"
+                  }
+                },
+                "Property": "ThreePointersAttempted"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "99efdfc8a8ad885496cb",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "vw_Player_Stats"
+                  }
+                },
+                "Property": "ThreePointPercentage"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "b0d986b02bd9dd0d78b7",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "vw_Player_Stats"
+                  }
+                },
+                "Property": "FreeThrowsMade"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "2782287e0b853a957a0d",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "vw_Player_Stats"
+                  }
+                },
+                "Property": "FreeThrowsAttempted"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "d901009a54b1187e06c3",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "vw_Player_Stats"
+                  }
+                },
+                "Property": "FreeThrowPercentage"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "e0a695604815b3086840",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "vw_Player_Stats"
+                  }
+                },
+                "Property": "TotalRebounds"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "ecb1191491e100808002",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "vw_Player_Stats"
+                  }
+                },
+                "Property": "ReboundsPerGame"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "63dcef167c3640077e21",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "vw_Player_Stats"
+                  }
+                },
+                "Property": "TotalAssists"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "f82e54f1eea34e703769",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "vw_Player_Stats"
+                  }
+                },
+                "Property": "AssistsPerGame"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "5016cf0ded4ea66178c9",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "vw_Player_Stats"
+                  }
+                },
+                "Property": "TotalSteals"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "3b9ba13baa957a6e1e91",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "vw_Player_Stats"
+                  }
+                },
+                "Property": "TotalBlocks"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "7fd443461296da180008",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "vw_Player_Stats"
+                  }
+                },
+                "Property": "TotalTurnovers"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "e57e8d451722a08d7561",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "vw_Player_Stats"
+                  }
+                },
+                "Property": "Salary"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "98244d5701e9bb978ac6",
+        "field": {
+          "Aggregation": {
+            "Expression": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "vw_Player_Stats"
+                  }
+                },
+                "Property": "CostPerPoint"
+              }
+            },
+            "Function": 0
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "68fd0274ba64bb0ce94d",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "vw_Player_Stats"
+              }
+            },
+            "Property": "SalaryBucket"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
+  }
+}

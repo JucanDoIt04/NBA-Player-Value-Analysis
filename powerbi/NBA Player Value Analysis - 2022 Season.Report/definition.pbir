@@ -1,0 +1,8 @@
+{
+  "version": "4.0",
+  "datasetReference": {
+    "byPath": {
+      "path": "../NBA Player Value Analysis - 2022 Season.SemanticModel"
+    }
+  }
+}
